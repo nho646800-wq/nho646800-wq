@@ -3,7 +3,7 @@
 ### Xin chào · I'm Hoàng Nguyễn
 
 **Business Analytics & Information Management @ Purdue**  
-*Learning about how things work under the hood, then turning them into practical software and augmented workflows for real stakeholders.*
+*Learning about how things work under the hood, then turning them into practical software and augmented workflows for real human beings.*
 
 <br>
 
